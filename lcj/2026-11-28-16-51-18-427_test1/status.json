@@ -1,0 +1,12 @@
+{
+  "session_id": "2026-11-28-16-51-18-427_test1",
+  "recording": false,
+  "control_state": "released",
+  "save_status": "no_data",
+  "ended": true,
+  "pid": 15951,
+  "updated_at": "2026-11-28-16-55-11-821",
+  "stop_epoch_ns": 1795856111819110167,
+  "recording_stopped_at": "2026-11-28-16-55-11-819",
+  "stop_reason": "released_before_control"
+}

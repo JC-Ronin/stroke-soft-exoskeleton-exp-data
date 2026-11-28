@@ -1,0 +1,123 @@
+profile=dual_pump (双泵全下肢) overrides={"extension_peak_torque": 5.0, "flexion_peak_torque": -5.0}
+NiceGUI ready to go on http://localhost:8080, http://192.168.3.89:8080, and http://192.168.50.1:8080
+[left] HS -> extension_rise, torque=+0.000, pneumatics=idle
+[right] HS -> flexion_rise, torque=+0.000, pneumatics=idle
+[left] HS -> extension_rise, torque=+0.000, pneumatics=idle
+[left] HS -> extension_rise, torque=+0.000, pneumatics=idle
+[right] HS -> flexion_rise, torque=+0.000, pneumatics=idle
+[left] HS -> extension_rise, torque=+0.000, pneumatics=idle
+[right] HS -> flexion_rise, torque=+0.000, pneumatics=idle
+[left] HS -> extension_rise, torque=+0.001, pneumatics=idle
+[right] HS -> flexion_rise, torque=+0.551, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.117, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.883, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.590, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=-0.342, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.100, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.387, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+1.945, pneumatics=extension
+[left] HS -> extension_rise, torque=-0.000, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.629, pneumatics=extension
+[left] HS -> extension_rise, torque=-1.453, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=-1.274, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.721, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.000, pneumatics=extension
+[left] HS -> extension_rise, torque=-4.257, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=-2.810, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+3.745, pneumatics=extension
+[left] HS -> extension_rise, torque=-3.009, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.555, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=-1.409, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.716, pneumatics=extension
+[left] HS -> extension_rise, torque=-1.219, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=-0.802, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+1.351, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.723, pneumatics=extension
+[left] HS -> extension_rise, torque=-0.533, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.626, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+2.126, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.000, pneumatics=extension
+[left] HS -> extension_rise, torque=-0.958, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.433, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.000, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.271, pneumatics=extension
+[left] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.602, pneumatics=extension
+[left] HS -> extension_rise, torque=-0.917, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.431, pneumatics=extension
+[left] HS -> extension_rise, torque=-0.172, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+0.827, pneumatics=extension
+[left] HS -> extension_rise, torque=-0.589, pneumatics=flexion
+[right] HS -> flexion_rise, torque=+4.839, pneumatics=extension
+[left] HS -> extension_rise, torque=-2.503, pneumatics=flexion
+[right] HS -> flexion_rise, torque=-0.000, pneumatics=extension
+Traceback (most recent call last):
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/jcronin/stroke-soft-exoskeleton-control/run_control.py", line 85, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/jcronin/stroke-soft-exoskeleton-control/run_control.py", line 80, in main
+    serve(runtime, config, host=args.host, port=args.port)
+  File "/home/jcronin/stroke-soft-exoskeleton-control/exo_control/web_ui.py", line 596, in serve
+    ui.run(host=host, port=int(port or config.web_port), title=f"全下肢辅助控制台 · {config.profile_title}",
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/nicegui/ui_run.py", line 311, in run
+    Server.instance.run()
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/nicegui/server.py", line 49, in run
+    super().run(sockets=sockets)
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/uvicorn/server.py", line 77, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/uvicorn/_compat.py", line 30, in asyncio_run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/asyncio/runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt

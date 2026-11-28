@@ -1,0 +1,20 @@
+{
+  "session_id": "2026-11-28-18-26-50-104_test2",
+  "recording": false,
+  "control_state": "released",
+  "save_status": "completed",
+  "ended": true,
+  "pid": 87450,
+  "updated_at": "2026-11-28-18-30-56-177",
+  "stop_epoch_ns": 1795861777666039424,
+  "recording_stopped_at": "2026-11-28-18-29-37-666",
+  "recording_started_at": "2026-11-28-18-27-07-397",
+  "part": 1,
+  "control_started_epoch_ns": 1795861627452860753,
+  "stop_reason": "web_stop_recording",
+  "error": "",
+  "saved_frames": 52781,
+  "csv_file": "/home/jcronin/stroke-soft-exoskeleton-exp-data/ccx/2026-11-28-18-26-50-104_test2/2026-11-28-18-26-50-104_test2_part001_control.csv",
+  "matrix_file": "/home/jcronin/stroke-soft-exoskeleton-exp-data/ccx/2026-11-28-18-26-50-104_test2/2026-11-28-18-26-50-104_test2_part001_insole_matrices.npy",
+  "control_stopped_epoch_ns": 1795861777805699649
+}

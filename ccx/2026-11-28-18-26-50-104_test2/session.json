@@ -1,0 +1,78 @@
+{
+  "session_id": "2026-11-28-18-26-50-104_test2",
+  "suffix": "test2",
+  "linked_imu": false,
+  "timezone": "Asia/Shanghai",
+  "schema": 1,
+  "clock": {
+    "offset_ns": 1447213921,
+    "uncertainty_ns": 31000000,
+    "samples": [
+      {
+        "remote_epoch_ns": 1795861606650282496,
+        "remote_monotonic_ns": 9796767782481,
+        "client_send_ns": 1795861604950622300,
+        "client_recv_ns": 1795861605395118800,
+        "monotonic_rtt_ns": 453000000,
+        "offset_ns": 1477411946,
+        "uncertainty_ns": 226500000
+      },
+      {
+        "remote_epoch_ns": 1795861607595436539,
+        "remote_monotonic_ns": 9797712936023,
+        "client_send_ns": 1795861606078785400,
+        "client_recv_ns": 1795861606159056600,
+        "monotonic_rtt_ns": 94000000,
+        "offset_ns": 1476515539,
+        "uncertainty_ns": 47000000
+      },
+      {
+        "remote_epoch_ns": 1795861608510555111,
+        "remote_monotonic_ns": 9798628054836,
+        "client_send_ns": 1795861606996284000,
+        "client_recv_ns": 1795861607079757300,
+        "monotonic_rtt_ns": 93000000,
+        "offset_ns": 1472534461,
+        "uncertainty_ns": 46500000
+      },
+      {
+        "remote_epoch_ns": 1795861610254591671,
+        "remote_monotonic_ns": 9800372091544,
+        "client_send_ns": 1795861608779685300,
+        "client_recv_ns": 1795861608835070200,
+        "monotonic_rtt_ns": 62000000,
+        "offset_ns": 1447213921,
+        "uncertainty_ns": 31000000
+      },
+      {
+        "remote_epoch_ns": 1795861611410751557,
+        "remote_monotonic_ns": 9801528251282,
+        "client_send_ns": 1795861609657774800,
+        "client_recv_ns": 1795861610104728500,
+        "monotonic_rtt_ns": 437000000,
+        "offset_ns": 1529499907,
+        "uncertainty_ns": 223476850
+      }
+    ],
+    "method": "minimum_rtt_midpoint_software_estimate",
+    "measured_at_ns": 1795861610104728500,
+    "master": "laptop",
+    "hardware_sync": false
+  },
+  "created_at": "2026-11-28-18-26-50-105",
+  "patient_id": "ccx",
+  "target_report_hz": null,
+  "profile": "dual_pump",
+  "profile_title": "双泵全下肢",
+  "overrides": {
+    "extension_peak_torque": 5.0,
+    "flexion_peak_torque": -5.0
+  },
+  "device_clock": {
+    "anchor_source_epoch_ns": 1795861612888792507,
+    "anchor_monotonic_ns": 9803006292584,
+    "subtract_offset_ns": 1447213921,
+    "basis": "laptop_wall_clock_estimate_anchored_to_monotonic",
+    "not_hardware_synchronized": true
+  }
+}

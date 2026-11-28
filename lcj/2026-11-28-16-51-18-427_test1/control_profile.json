@@ -1,0 +1,9 @@
+{
+  "profile": "dual_pump",
+  "title": "双泵全下肢",
+  "overrides": {
+    "extension_peak_torque": 3.0,
+    "flexion_peak_torque": -3.0,
+    "pump_hold_speed": 78
+  }
+}

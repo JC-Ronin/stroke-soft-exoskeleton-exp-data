@@ -1,0 +1,78 @@
+{
+  "session_id": "2026-11-29-18-44-43-744_ctrl-gait_test13",
+  "suffix": "test13",
+  "linked_imu": true,
+  "timezone": "Asia/Shanghai",
+  "schema": 1,
+  "clock": {
+    "offset_ns": 140822389,
+    "uncertainty_ns": 39949300,
+    "samples": [
+      {
+        "remote_epoch_ns": 1795949081484275289,
+        "remote_monotonic_ns": 14379506961185,
+        "client_send_ns": 1795949081303503600,
+        "client_recv_ns": 1795949081383402200,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": 140822389,
+        "uncertainty_ns": 39949300
+      },
+      {
+        "remote_epoch_ns": 1795949082104019389,
+        "remote_monotonic_ns": 14380126705064,
+        "client_send_ns": 1795949081921649000,
+        "client_recv_ns": 1795949082003975400,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": 141207189,
+        "uncertainty_ns": 41163200
+      },
+      {
+        "remote_epoch_ns": 1795949082618388749,
+        "remote_monotonic_ns": 14380641074498,
+        "client_send_ns": 1795949082436357100,
+        "client_recv_ns": 1795949082517998500,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": 141210949,
+        "uncertainty_ns": 40820700
+      },
+      {
+        "remote_epoch_ns": 1795949083227302470,
+        "remote_monotonic_ns": 14381249988256,
+        "client_send_ns": 1795949083043715400,
+        "client_recv_ns": 1795949083127685100,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": 141602220,
+        "uncertainty_ns": 41984850
+      },
+      {
+        "remote_epoch_ns": 1795949083835860951,
+        "remote_monotonic_ns": 14381858546940,
+        "client_send_ns": 1795949083651710800,
+        "client_recv_ns": 1795949083744873600,
+        "monotonic_rtt_ns": 94000000,
+        "offset_ns": 137568751,
+        "uncertainty_ns": 47000000
+      }
+    ],
+    "method": "minimum_rtt_midpoint_software_estimate",
+    "measured_at_ns": 1795949083744873600,
+    "master": "laptop",
+    "hardware_sync": false
+  },
+  "created_at": "2026-11-29-18-44-43-744",
+  "patient_id": "lcj",
+  "mode": "ctrl-gait",
+  "profile": "dual_pump",
+  "profile_title": "双泵全下肢",
+  "overrides": {
+    "extension_peak_torque": 4.0,
+    "flexion_peak_torque": -4.0
+  },
+  "device_clock": {
+    "anchor_source_epoch_ns": 1795949084642868589,
+    "anchor_monotonic_ns": 14382665554671,
+    "subtract_offset_ns": 140822389,
+    "basis": "laptop_wall_clock_estimate_anchored_to_monotonic",
+    "not_hardware_synchronized": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "session_id": "2026-11-29-16-29-54-671_ctrl-gait_test6",
+  "recording": false,
+  "control_state": "released",
+  "save_status": "no_data",
+  "ended": true,
+  "pid": 3863,
+  "updated_at": "2026-11-29-16-30-43-793",
+  "stop_epoch_ns": 1795941043791094774,
+  "recording_stopped_at": "2026-11-29-16-30-43-791",
+  "stop_reason": "released_before_control"
+}

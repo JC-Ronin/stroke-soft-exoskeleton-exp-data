@@ -1,0 +1,68 @@
+profile=dual_pump (双泵全下肢) overrides={}
+NiceGUI ready to go on http://localhost:8080, http://192.168.3.89:8080, and http://192.168.50.1:8080
+[right] HS -> extension_rise, torque=+0.000, pneumatics=idle
+[left] HS -> flexion_rise, torque=+0.000, pneumatics=idle
+[right] HS -> extension_rise, torque=+0.000, pneumatics=exhaust_stage_2
+[left] HS -> flexion_rise, torque=+0.000, pneumatics=exhaust_stage_1
+[right] HS -> extension_rise, torque=+0.000, pneumatics=exhaust_stage_1
+[left] HS -> flexion_rise, torque=+0.000, pneumatics=exhaust_stage_1
+[right] HS -> extension_rise, torque=+0.000, pneumatics=idle
+[left] HS -> flexion_rise, torque=+0.000, pneumatics=idle
+[right] HS -> extension_rise, torque=+0.001, pneumatics=idle
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[right] HS -> extension_rise, torque=-0.256, pneumatics=flexion
+[left] HS -> flexion_rise, torque=+1.150, pneumatics=extension
+[right] HS -> extension_rise, torque=+0.002, pneumatics=flexion
+[left] HS -> flexion_rise, torque=+0.972, pneumatics=extension
+[right] HS -> extension_rise, torque=+0.002, pneumatics=flexion
+[left] HS -> flexion_rise, torque=+1.573, pneumatics=extension
+[right] HS -> extension_rise, torque=+0.002, pneumatics=flexion
+[left] HS -> flexion_rise, torque=+1.128, pneumatics=extension
+[right] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[right] HS -> extension_rise, torque=-0.981, pneumatics=flexion
+[left] HS -> flexion_rise, torque=+0.313, pneumatics=extension
+[right] HS -> extension_rise, torque=-0.610, pneumatics=flexion
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[right] HS -> extension_rise, torque=-0.554, pneumatics=flexion
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[right] HS -> extension_rise, torque=-0.594, pneumatics=flexion
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=extension
+[right] HS -> extension_rise, torque=-0.861, pneumatics=flexion
+[left] HS -> flexion_rise, torque=-0.002, pneumatics=extension
+[right] HS -> extension_rise, torque=-0.988, pneumatics=flexion
+[left] HS -> flexion_rise, torque=+1.106, pneumatics=extension
+[right] HS -> extension_rise, torque=+0.001, pneumatics=flexion
+[left] HS -> flexion_rise, torque=+2.806, pneumatics=extension
+[right] HS -> extension_rise, torque=+0.002, pneumatics=exhaust_stage_1
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=exhaust_stage_1
+Traceback (most recent call last):
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/jcronin/stroke-soft-exoskeleton-control/run_control.py", line 99, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/jcronin/stroke-soft-exoskeleton-control/run_control.py", line 94, in main
+    serve(runtime, config, host=args.host, port=args.port)
+  File "/home/jcronin/stroke-soft-exoskeleton-control/exo_control/web_ui.py", line 743, in serve
+    ui.run(host=host, port=int(port or config.web_port), title=f"{title} · {config.profile_title}",
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/nicegui/ui_run.py", line 311, in run
+    Server.instance.run()
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/nicegui/server.py", line 49, in run
+    super().run(sockets=sockets)
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/uvicorn/server.py", line 77, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/uvicorn/_compat.py", line 30, in asyncio_run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/asyncio/runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt

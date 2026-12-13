@@ -1,0 +1,43 @@
+{
+  "csv_file": "2026-12-13-22-12-24-424_only-gait_gait-data-right-abnorm-02_part001_imu.csv",
+  "rows": 114988,
+  "frames_per_device": {
+    "WT5500015406": 16346,
+    "WT5500015351": 16439,
+    "WT5500015324": 16441,
+    "WT5500015245": 16441,
+    "WT5500015269": 16441,
+    "WT5500015441": 16440,
+    "WT5500015335": 16440
+  },
+  "binding": {
+    "pelvic": "WT5500015351",
+    "left_thigh": "WT5500015245",
+    "right_thigh": "WT5500015335",
+    "left_shank": "WT5500015441",
+    "right_shank": "WT5500015269",
+    "left_foot": "WT5500015324",
+    "right_foot": "WT5500015406"
+  },
+  "stop_reason": "control_stop",
+  "error": "",
+  "started_monotonic_ns": 4416599308257,
+  "stopped_monotonic_ns": 4580955484372,
+  "started_epoch_ns": 1797171160127493787,
+  "stopped_epoch_ns": 1797171324483669902,
+  "clock": {
+    "anchor_source_epoch_ns": 1797171144257935139,
+    "anchor_monotonic_ns": 4402037321157,
+    "subtract_offset_ns": -1307571548
+  },
+  "time_basis": "receive_monotonic_ns 为树莓派 CLOCK_MONOTONIC，与控制/鞋垫 CSV 同一时钟；TCP 可能把多帧合并到达，相邻帧接收时间相同，可结合 device_time 片上毫秒时间重建均匀时间轴",
+  "units": {
+    "acc": "g",
+    "gyro": "deg/s",
+    "mag": "uT",
+    "angle": "deg (roll, pitch, yaw)",
+    "temp": "degC",
+    "battery": "V",
+    "rssi": "dBm"
+  }
+}

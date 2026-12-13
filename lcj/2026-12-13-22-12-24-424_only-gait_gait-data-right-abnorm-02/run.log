@@ -1,0 +1,175 @@
+profile=only_gait (仅步态采集（不助力）) overrides={}
+NiceGUI ready to go on http://localhost:8080, http://192.168.3.89:8080, http://192.168.50.1:8080, and http://192.168.8.181:8080
+hip motor disabled (debug): assist_side=right from config
+[right] HS -> extension_rise, torque=+0.000, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.000, pneumatics=released
+[right] HS -> extension_rise, torque=+0.000, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.000, pneumatics=released
+[right] HS -> extension_rise, torque=+0.000, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.000, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.604, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.154, pneumatics=released
+[right] HS -> extension_rise, torque=-0.327, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.190, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.610, pneumatics=released
+[right] HS -> extension_rise, torque=-0.130, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.369, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.003, pneumatics=released
+[right] HS -> extension_rise, torque=-0.725, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.937, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.776, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+2.390, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.111, pneumatics=released
+[right] HS -> extension_rise, torque=-0.201, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.598, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.002, pneumatics=released
+[right] HS -> extension_rise, torque=-0.470, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.002, pneumatics=released
+[right] HS -> extension_rise, torque=-0.110, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.002, pneumatics=released
+[right] HS -> extension_rise, torque=-0.127, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.270, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.711, pneumatics=released
+[right] HS -> extension_rise, torque=-0.166, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.915, pneumatics=released
+[right] HS -> extension_rise, torque=-0.361, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.002, pneumatics=released
+[right] HS -> extension_rise, torque=-0.546, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.098, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.453, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.000, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.283, pneumatics=released
+[right] HS -> extension_rise, torque=-0.603, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.217, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.002, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.003, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.300, pneumatics=released
+[right] HS -> extension_rise, torque=+0.003, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.461, pneumatics=released
+[right] HS -> extension_rise, torque=-0.091, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.370, pneumatics=released
+[right] HS -> extension_rise, torque=-0.911, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.262, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.213, pneumatics=released
+[right] HS -> extension_rise, torque=-0.943, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.475, pneumatics=released
+[right] HS -> extension_rise, torque=-0.664, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.410, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.003, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.761, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.628, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.235, pneumatics=released
+[right] HS -> extension_rise, torque=-0.259, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-1.034, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.003, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.002, pneumatics=released
+[right] HS -> extension_rise, torque=+0.002, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.053, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.002, pneumatics=released
+[right] HS -> extension_rise, torque=-0.746, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.784, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.158, pneumatics=released
+[right] HS -> extension_rise, torque=-0.352, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.428, pneumatics=released
+[right] HS -> extension_rise, torque=-0.136, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.018, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.422, pneumatics=released
+[right] HS -> extension_rise, torque=+0.003, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.089, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.408, pneumatics=released
+[right] HS -> extension_rise, torque=-0.561, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.251, pneumatics=released
+[right] HS -> extension_rise, torque=-0.426, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.251, pneumatics=released
+[right] HS -> extension_rise, torque=-0.137, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.342, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.950, pneumatics=released
+[right] HS -> extension_rise, torque=-0.055, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=-0.375, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+1.278, pneumatics=released
+[right] HS -> extension_rise, torque=-0.539, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=+0.547, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[right] HS -> extension_rise, torque=+0.001, pneumatics=released
+[left] HS -> flexion_rise, torque=-0.001, pneumatics=released
+Traceback (most recent call last):
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/jcronin/stroke-soft-exoskeleton-control/run_control.py", line 99, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/jcronin/stroke-soft-exoskeleton-control/run_control.py", line 94, in main
+    serve(runtime, config, host=args.host, port=args.port)
+  File "/home/jcronin/stroke-soft-exoskeleton-control/exo_control/web_ui.py", line 743, in serve
+    ui.run(host=host, port=int(port or config.web_port), title=f"{title} · {config.profile_title}",
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/nicegui/ui_run.py", line 311, in run
+    Server.instance.run()
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/nicegui/server.py", line 49, in run
+    super().run(sockets=sockets)
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/uvicorn/server.py", line 77, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/site-packages/uvicorn/_compat.py", line 30, in asyncio_run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/jcronin/miniconda3/envs/rpi5-gpio/lib/python3.11/asyncio/runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt

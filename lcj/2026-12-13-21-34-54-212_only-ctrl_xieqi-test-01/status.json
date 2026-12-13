@@ -1,0 +1,20 @@
+{
+  "session_id": "2026-12-13-21-34-54-212_only-ctrl_xieqi-test-01",
+  "recording": false,
+  "control_state": "released",
+  "save_status": "completed",
+  "ended": true,
+  "pid": 2641,
+  "updated_at": "2026-12-13-21-36-08-937",
+  "stop_epoch_ns": 1797168943788930949,
+  "recording_stopped_at": "2026-12-13-21-35-43-788",
+  "recording_started_at": "2026-12-13-21-35-16-322",
+  "part": 1,
+  "control_started_epoch_ns": 1797168916372022948,
+  "stop_reason": "web_stop_recording",
+  "error": "",
+  "saved_frames": 8073,
+  "csv_file": "/home/jcronin/stroke-soft-exoskeleton-exp-data/lcj/2026-12-13-21-34-54-212_only-ctrl_xieqi-test-01/2026-12-13-21-34-54-212_only-ctrl_xieqi-test-01_part001_control.csv",
+  "matrix_file": "/home/jcronin/stroke-soft-exoskeleton-exp-data/lcj/2026-12-13-21-34-54-212_only-ctrl_xieqi-test-01/2026-12-13-21-34-54-212_only-ctrl_xieqi-test-01_part001_insole_matrices.npy",
+  "control_stopped_epoch_ns": 1797168943962722406
+}

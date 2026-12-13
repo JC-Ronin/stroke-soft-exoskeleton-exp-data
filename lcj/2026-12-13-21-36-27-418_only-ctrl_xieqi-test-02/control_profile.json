@@ -1,0 +1,8 @@
+{
+  "profile": "dual_pump",
+  "title": "双泵全下肢",
+  "overrides": {
+    "assist_side": "left",
+    "hip_motor_enabled": false
+  }
+}

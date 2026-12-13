@@ -1,0 +1,245 @@
+{
+  "passed": false,
+  "failures": [
+    "pelvic pitch 变化 5.6° > 5°"
+  ],
+  "segments": {
+    "pelvic": {
+      "device_id": "WT5500015351",
+      "samples": 501,
+      "range_deg": {
+        "roll": 81.782,
+        "pitch": 5.565,
+        "yaw": 80.771
+      },
+      "mean_deg": {
+        "roll": 47.8297,
+        "pitch": -84.6495,
+        "yaw": 11.9085
+      },
+      "std_deg": {
+        "roll": 25.5472,
+        "pitch": 1.901,
+        "yaw": 25.1964
+      },
+      "mean_acc_g": [
+        1.00278,
+        0.00625,
+        0.10739
+      ],
+      "mean_gyro_dps": [
+        2.8331,
+        -1.651,
+        -1.3855
+      ],
+      "pitch_range_deg": 5.565,
+      "passed": false,
+      "reason": "pitch 变化 5.6° > 5°"
+    },
+    "left_thigh": {
+      "device_id": "WT5500015245",
+      "samples": 501,
+      "range_deg": {
+        "roll": 2.587,
+        "pitch": 1.835,
+        "yaw": 3.554
+      },
+      "mean_deg": {
+        "roll": -158.869,
+        "pitch": -83.3923,
+        "yaw": -79.7025
+      },
+      "std_deg": {
+        "roll": 0.717,
+        "pitch": 0.4522,
+        "yaw": 0.7714
+      },
+      "mean_acc_g": [
+        0.99739,
+        -0.06404,
+        -0.07363
+      ],
+      "mean_gyro_dps": [
+        2.8305,
+        -1.0293,
+        -1.1396
+      ],
+      "pitch_range_deg": 1.835,
+      "passed": true
+    },
+    "right_thigh": {
+      "device_id": "WT5500015335",
+      "samples": 499,
+      "range_deg": {
+        "roll": 3.301,
+        "pitch": 0.346,
+        "yaw": 2.922
+      },
+      "mean_deg": {
+        "roll": 175.1564,
+        "pitch": -78.7857,
+        "yaw": -10.7989
+      },
+      "std_deg": {
+        "roll": 0.7113,
+        "pitch": 0.1175,
+        "yaw": 0.6015
+      },
+      "mean_acc_g": [
+        0.98507,
+        0.0176,
+        -0.20089
+      ],
+      "mean_gyro_dps": [
+        0.7805,
+        0.2348,
+        -0.1896
+      ],
+      "pitch_range_deg": 0.346,
+      "passed": true
+    },
+    "left_shank": {
+      "device_id": "WT5500015441",
+      "samples": 500,
+      "range_deg": {
+        "roll": 6.801,
+        "pitch": 0.588,
+        "yaw": 7.053
+      },
+      "mean_deg": {
+        "roll": 126.2402,
+        "pitch": -83.3864,
+        "yaw": 42.529
+      },
+      "std_deg": {
+        "roll": 2.0623,
+        "pitch": 0.167,
+        "yaw": 2.1565
+      },
+      "mean_acc_g": [
+        1.00277,
+        0.07021,
+        -0.06457
+      ],
+      "mean_gyro_dps": [
+        1.7971,
+        0.0055,
+        -0.917
+      ],
+      "pitch_range_deg": 0.588,
+      "passed": true
+    },
+    "right_shank": {
+      "device_id": "WT5500015269",
+      "samples": 500,
+      "range_deg": {
+        "roll": 16.243,
+        "pitch": 0.621,
+        "yaw": 15.727
+      },
+      "mean_deg": {
+        "roll": 88.1966,
+        "pitch": -86.2401,
+        "yaw": -57.8828
+      },
+      "std_deg": {
+        "roll": 5.0494,
+        "pitch": 0.1542,
+        "yaw": 4.9051
+      },
+      "mean_acc_g": [
+        1.00739,
+        0.06409,
+        -0.00109
+      ],
+      "mean_gyro_dps": [
+        0.2697,
+        0.2308,
+        -0.1135
+      ],
+      "pitch_range_deg": 0.621,
+      "passed": true
+    },
+    "left_foot": {
+      "device_id": "WT5500015324",
+      "samples": 501,
+      "range_deg": {
+        "roll": 0.066,
+        "pitch": 0.17,
+        "yaw": 0.209
+      },
+      "mean_deg": {
+        "roll": 2.9775,
+        "pitch": -5.1873,
+        "yaw": 27.4576
+      },
+      "std_deg": {
+        "roll": 0.0165,
+        "pitch": 0.054,
+        "yaw": 0.081
+      },
+      "mean_acc_g": [
+        0.09043,
+        0.05245,
+        1.00556
+      ],
+      "mean_gyro_dps": [
+        0.0028,
+        -0.0005,
+        -0.0077
+      ],
+      "pitch_range_deg": 0.17,
+      "passed": true
+    },
+    "right_foot": {
+      "device_id": "WT5500015406",
+      "samples": 502,
+      "range_deg": {
+        "roll": 0.121,
+        "pitch": 0.335,
+        "yaw": 0.148
+      },
+      "mean_deg": {
+        "roll": -3.3274,
+        "pitch": -5.983,
+        "yaw": -156.5257
+      },
+      "std_deg": {
+        "roll": 0.0359,
+        "pitch": 0.1236,
+        "yaw": 0.0437
+      },
+      "mean_acc_g": [
+        0.11228,
+        -0.0667,
+        0.98526
+      ],
+      "mean_gyro_dps": [
+        0.4722,
+        0.2824,
+        1.3726
+      ],
+      "pitch_range_deg": 0.335,
+      "passed": true
+    }
+  },
+  "session_id": "2026-12-13-21-52-08-954_only-gait_gait-data-02",
+  "attempt": 1,
+  "duration_s": 5.0,
+  "threshold_deg": 5.0,
+  "criterion": "每个部位 pitch 在采集时段内的变化范围（max-min）不超过阈值（roll/yaw 不参与判定）",
+  "start_monotonic_ns": 3196151266406,
+  "end_monotonic_ns": 3201151266406,
+  "start_epoch_ns": 1797169939712946459,
+  "end_epoch_ns": 1797169944712946459,
+  "started_at": "2026-12-13-21-52-19-712",
+  "device_clock": {
+    "anchor_source_epoch_ns": 1797169928593550557,
+    "anchor_monotonic_ns": 3186372935501,
+    "subtract_offset_ns": -1341064997,
+    "basis": "laptop_wall_clock_estimate_anchored_to_monotonic",
+    "not_hardware_synchronized": true
+  },
+  "labels": {},
+  "raw_file": "try01_raw.csv"
+}

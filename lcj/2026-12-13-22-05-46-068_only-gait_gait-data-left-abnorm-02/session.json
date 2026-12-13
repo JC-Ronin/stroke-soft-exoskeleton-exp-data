@@ -1,0 +1,75 @@
+{
+  "session_id": "2026-12-13-22-05-46-068_only-gait_gait-data-left-abnorm-02",
+  "suffix": "gait-data-left-abnorm-02",
+  "linked_imu": true,
+  "timezone": "Asia/Shanghai",
+  "schema": 1,
+  "clock": {
+    "offset_ns": -1315528907,
+    "uncertainty_ns": 40204500,
+    "samples": [
+      {
+        "remote_epoch_ns": 1797170742354699593,
+        "remote_monotonic_ns": 4000134084500,
+        "client_send_ns": 1797170743630024000,
+        "client_recv_ns": 1797170743710433000,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": -1315528907,
+        "uncertainty_ns": 40204500
+      },
+      {
+        "remote_epoch_ns": 1797170742868033007,
+        "remote_monotonic_ns": 4000647418063,
+        "client_send_ns": 1797170744143435300,
+        "client_recv_ns": 1797170744225422900,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": -1316396093,
+        "uncertainty_ns": 40993800
+      },
+      {
+        "remote_epoch_ns": 1797170743467941710,
+        "remote_monotonic_ns": 4001247326987,
+        "client_send_ns": 1797170744743208100,
+        "client_recv_ns": 1797170744824281600,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": -1315803140,
+        "uncertainty_ns": 40536750
+      },
+      {
+        "remote_epoch_ns": 1797170744089041521,
+        "remote_monotonic_ns": 4001868426317,
+        "client_send_ns": 1797170745364192700,
+        "client_recv_ns": 1797170745445956700,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": -1316033179,
+        "uncertainty_ns": 40882000
+      },
+      {
+        "remote_epoch_ns": 1797170744709083878,
+        "remote_monotonic_ns": 4002488468970,
+        "client_send_ns": 1797170745986142200,
+        "client_recv_ns": 1797170746068923300,
+        "monotonic_rtt_ns": 78000000,
+        "offset_ns": -1318448872,
+        "uncertainty_ns": 41390550
+      }
+    ],
+    "method": "minimum_rtt_midpoint_software_estimate",
+    "measured_at_ns": 1797170746068923300,
+    "master": "laptop",
+    "hardware_sync": false
+  },
+  "created_at": "2026-12-13-22-05-46-068",
+  "patient_id": "lcj",
+  "mode": "only-gait",
+  "profile": "only_gait",
+  "profile_title": "仅步态采集（不助力）",
+  "overrides": {},
+  "device_clock": {
+    "anchor_source_epoch_ns": 1797170745618102302,
+    "anchor_monotonic_ns": 4003397487876,
+    "subtract_offset_ns": -1315528907,
+    "basis": "laptop_wall_clock_estimate_anchored_to_monotonic",
+    "not_hardware_synchronized": true
+  }
+}
